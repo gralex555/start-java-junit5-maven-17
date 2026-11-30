@@ -34,7 +34,7 @@ public class CartTest {
 
     @Step("Добавить в корзину товар [{name}]")
     @DisplayName("Добавляет товар в корзину")
-    @Description("добавляем конкретный товар в корзину с названием")
+    @Description("добавляем конкретный товар в корзину")
     @Severity(SeverityLevel.CRITICAL)
     @Story("добавляем конкретный товар в корзину с названием") // нюансы сценария
     public void addItem(String name) {
