@@ -34,7 +34,7 @@ pipeline {
                     script {
                         if (fileExists('target/allure-results')) {
                             allure(
-                                commandline: 'Allure-2',
+                                commandline: 'Allure1',
                                 jdk: 'JDK 27',
                                 reportBuildPolicy: 'ALWAYS',
                                 results: [[path: 'target/allure-results']]
